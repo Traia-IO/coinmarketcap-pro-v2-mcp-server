@@ -1,7 +1,7 @@
 [project]
 name = "coinmarketcap-pro-v2-mcp-server"
 version = "0.1.0"
-description = "MCP server for CoinMarketCap Pro v2 API with  HTTP 402 payment protocol support"
+description = "MCP server for CoinMarketCap Pro v2 API with  authentication and  HTTP 402 payment protocol support"
 requires-python = ">=3.12"
 dependencies = [
     "anyio>=4.0.0",
